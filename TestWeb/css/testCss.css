@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex; 
+  flex-direction: column; 
+  min-height: 100vh;
+}
+
+/* Header */
+.header { /* My Website */
+  background-color: #B3C8CF;
+  color: black;
+  text-align: center;
+  padding: 30px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar { /* แถบดำ KMUTNB */
+  overflow: hidden;
+  background-color: #BED7DC;
+  display: flex;
+  align-items: center;
+}
+
+.navbar a { /* KMUTNB */
+  color: rgb(0, 0, 0);
+  padding: 15px 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover { /* ชี้ที่หัวข้อ KMUTNB */
+  background-color: #aee3f1;
+}
+
+.navbar .search-box { /* ช่องค้นหา */
+  margin-left: auto;
+}
+
+.navbar input[type=text] { /* ขนาดช่องค้นหา */
+  width: 378px; /* ความยาว */
+  border-radius: 5px;
+  padding: 7px;
+}
+
+.navbar button { /* ขนาด Go */
+  padding: 7px 14px;
+  background: #748DAE;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin-right: 15px; /* เว้นห่างจากขอบจอขวา */
+}
+
+.image {
+  width: 300px;       /* กำหนดความกว้าง */
+  height: auto;       /* ความสูงปรับตามสัดส่วน */
+  border-radius: 12px; /* มุมโค้ง */
+  padding: 5px;
+}
+
+/* Layout */
+.row {
+  display: flex;
+  flex: 1;
+}
+
+.side { /* พื้นหลัง ปุ่มไปหน้าอื่น */
+  width: 450px;
+  background: #cfe6ec;
+  padding: 15px;
+}
+
+.side button { /* ปุ่ม */
+  display: block;
+  width: 450px;
+  padding: 12px;
+  margin-bottom: 3px;
+  background-color: #F8FAFC;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 16px;
+  display: inline-block;
+  text-decoration: none; /* เอา underline ออก */
+}
+
+.side button:hover {
+  background-color: #D9EAFD;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #89A8B2;
+  color: white;
+}
+
+.total {
+  background-color: #a6bac0;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  background-color: #8cb0b9;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: auto;
+}
+
+iframe {
+  height: 450px;
+  width: 800px;
+}
+
+.register-form input {
+  background: white;
+  padding: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  border-radius: 5px;
+  gap: 3px;
+  width: 300px;
+  margin-bottom: 5px;
+}
+
+.BtnRegis {
+  width: 300px;
+  font-size: 15px;
+  background:  rgb(24, 85, 126);
+  color: rgb(255, 255, 255);
+  padding: 5px;
+  border-radius: 5px;
+  height: 35px;
+  width: 310px;
+  margin-bottom: 7px;
+}
+
+.BtnCancel {
+  width: 300px;
+  font-size: 15px;
+  padding: 5px;
+  border-radius: 5px;
+  height: 35px;
+  width: 310px;
+}
